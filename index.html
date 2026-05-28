@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio | Inicio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #2c3e50, #3498db);
+            color: white;
+            border-radius: 0 0 30px 30px;
+            padding: 3rem 0;
+            margin-bottom: 2rem;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border: 4px solid white;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .card-hobby {
+            transition: transform 0.3s;
+            border-radius: 15px;
+            border: none;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-hobby:hover {
+            transform: translateY(-8px);
+        }
+
+        .bibliografia {
+            background: white;
+            border-left: 5px solid #3498db;
+            border-radius: 12px;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #ecf0f1;
+        }
+
+        .icon-circle {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-code-slash"></i> MiPortafolio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.php">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admin/login.php">Admin</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero text-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4">
+                    <img src="img\Imagen de WhatsApp 2025-10-13 a las 19.17.38_c4a0c20d.jpg" alt="Foto perfil"
+                        class="profile-img rounded-circle">
+                </div>
+                <div class="col-md-8 text-md-start">
+                    <h1 class="display-4 fw-bold">Deyvis Giler</h1>
+                    <p class="lead">Desarrollador en Proceso | Apasionado por la tecnología y el aprendizaje
+                        continuo</p>
+                    <p><i class="bi bi-geo-alt"></i> Joya de los Sachas, Ecuador | <i class="bi bi-envelope"></i>
+                        deyvis.infinityfreeapp.com</p>
+                    <a href="contacto.php" class="btn btn-warning btn-lg rounded-pill">Contáctame <i
+                            class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- Biografía -->
+        <div class="row mb-5">
+            <div class="col-lg-8">
+                <div class="card p-4 shadow-sm rounded-4">
+                    <h3><i class="bi bi-person-circle text-primary"></i> Biografía</h3>
+                    <p>¡Hola! Soy Deyvis, un apasionado desarrollador web con experiencia en PHP, JavaScript y bases de
+                        datos.
+                        Proximo a ser un Ingeniero de Tecnologías de la informacion. Me encanta crear soluciones
+                        prácticas que
+                        faciliten la vida de las personas.</p>
+                    <p>Mi objetivo es construir aplicaciones escalables y con excelente experiencia de usuario. Fuera
+                        del código disfruto el ajedrez, la musica y los videojuegos.</p>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card p-4 shadow-sm rounded-4 bg-primary text-white">
+                    <h4><i class="bi bi-star-fill"></i> Datos clave</h4>
+                    <ul class="list-unstyled mt-3">
+                        <li><i class="bi bi-calendar"></i> 23 años</li>
+                        <li><i class="bi bi-laptop"></i> 5+ proyectos entregados</li>
+                        <li><i class="bi bi-globe"></i> Idiomas: Español, Inglés</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hobbies -->
+        <h2 class="text-center mb-4 fw-bold"><i class="bi bi-heart-fill text-danger"></i> Mis Hobbies</h2>
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card card-hobby p-3 text-center">
+                    <i class="bi bi-controller fs-1 text-primary"></i>
+                    <h4>Videojuegos</h4>
+                    <p>Amante de los Shooters y a los juegos de estrategia. Me relajan y ayudan a pensar creativamente.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-hobby p-3 text-center">
+                    <i class="bi bi-music-note-beamed fs-1 text-success"></i>
+                    <h4>Música</h4>
+                    <p>Música relajante que me ayuda a concentrarme. Disfruto del rock y la electrónica.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-hobby p-3 text-center">
+                    <i class="bi bi-cup-hot fs-1 text-primary"></i>
+                    <h4>Café de especialidad</h4>
+                    <p>Disfruto del café de especialidad y sus diferentes sabores.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-3">
+        <p class="mb-0">&copy; 2026 Deyvis Giler - Proyecto académico con PHP, MySQL y Bootstrap</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
